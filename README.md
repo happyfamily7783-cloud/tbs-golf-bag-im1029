@@ -59,6 +59,6 @@ Phím khi chiếu: → / Space = tiếp · ← = lùi · `.`/`b` màn đen · `f
 
 ## Ghi chú về repo
 
-- Repo **private**: có tài liệu công ty phát cho sinh viên, ảnh thực địa, bài nhóm khác dùng tham khảo — không công khai.
+- Repo **public** (Cody chọn 02/12/2026 để cả nhóm tải về không cần tài khoản): tải ZIP tại https://github.com/happyfamily7783-cloud/tbs-golf-bag-im1029/archive/refs/heads/main.zip. Repo có tài liệu công ty phát cho sinh viên, ghi chú thực địa và chat cũ trong `_codex_import/` — không thêm thông tin cá nhân (email, SĐT, mã truy cập) vào đây.
 - Không có trong repo: `node_modules/`, `web3d/dist/`, `web3d/.deploy/`, `tmp/` (bản sao lưu Obsidian cũ), file nháp mockup.
 - Đường dẫn gốc trên máy chủ dự án: `D:\học\manufactoring system`. Các đường dẫn tuyệt đối trong `CLAUDE.md`/`progress.md` là theo máy đó; trong repo thì tính từ thư mục gốc.
