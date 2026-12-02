@@ -25,13 +25,7 @@ export function buildBay(scene) {
   group.add(plate);
   [[x0, z0, x1, z0], [x1, z0, x1, z1], [x1, z1, x0, z1], [x0, z1, x0, z0]].forEach(([a, b, c, e]) => group.add(hazardStrip(a, b, c, e, 0.7)));
 
-  // Sign
-  const sign = textPlane('MODEL G-01 — group-built illustrative data, not TBS measurements', {
-    size: 0.6, color: THEME.text.signInk, bg: THEME.text.signBg, font: '600 70px "IBM Plex Mono", monospace',
-  });
-  // Back edge, above the towers: always in frame behind the data, never between camera and towers.
-  sign.position.set(x - 1.5, 4.6, z0 - 0.3);
-  group.add(sign, box(0.12, 4.9, 0.12, M.steel, x - 7.9, 0, z0 - 0.4), box(0.12, 4.9, 0.12, M.steel, x + 4.9, 0, z0 - 0.4));
+  // Glow over the bay (lit at S1.1 to point the audience at the model area)
   const signGlow = new THREE.PointLight(COLOR.sodium, 0, 10, 2);
   signGlow.position.set(x - 1.5, 5.5, z0 + 2);
   group.add(signGlow);

@@ -65,7 +65,7 @@ const S1 = {
         { at: 0, label: 'Course lectures', text: 'Process types, process design, QC rules, line balancing, control loop' },
         { at: 0, label: 'TBS documentation [5]', text: 'Company introduction: process flow, QC rules, sample figures', source: TBS },
         { at: 0, label: 'Field research [6–7]', text: 'Site visit on 5 Nov 2026: notes and observations', source: FIELD },
-        { at: 0, label: 'Dataset G-01 [8]', text: 'Group-built line dataset — illustrative, not TBS data', source: G },
+        { at: 0, label: 'Dataset G-01 [8]', text: 'Group-built line dataset for the quantitative part', source: G },
         { at: 1, label: 'Why a model?', text: 'Detailed line data are confidential, so the quantitative part runs on a model — shown in a separate bay.', source: GR },
       ],
     },
