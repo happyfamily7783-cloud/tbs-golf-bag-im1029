@@ -1,0 +1,6 @@
+thread_id: 01a18a8e-1866-7990-bed8-704ef9c03352
+updated_at: 2026-10-31T15:58:09+00:00
+rollout_path: \\?\C:\Users\Nguyen Thanh Khoi\.codex\sessions\2026\10\30\rollout-2026-10-30T16-30-02-01a18a8e-1866-7990-bed8-704ef9c03352_01a18c25-1288-7610-9f0c-fc8eed010703.jsonl
+cwd: \\?\D:\học\manufactoring system
+
+Created and formatted Google Doc `Manufacturing System | Group Research Brain & Report Workspace` (document ID retained in prior rollout) from the Obsidian vault. It contains 32 tabs (00–19, AQUA subtabs, and source/operations tabs), 47 native tables, 275 links with no broken internal targets, and all tabs set to Pageless. Markdown table-flattening was replaced with native Docs tables: 2–3-column tables remain horizontal; wider matrices use a readable two-column label/details layout. Tables received column widths, header styling, compact typography, and pinned header-row formatting (verified as table headers). The document was shared with `[email đã ẩn]` as writer; the school account remained owner. Visual checks were performed on tabs 03 and 13. A temporary QA tab was created and deleted. Remaining limitation: report content is still a draft because tour data, rubric, exact deadline, and group-size approval are unresolved.

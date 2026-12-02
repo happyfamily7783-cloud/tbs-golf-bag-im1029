@@ -1,0 +1,122 @@
+[
+  {
+    "section": "4.1",
+    "reason": "Shipping destinations do not establish job quantity; distinguish repeat categories from proven reuse.",
+    "old": "There are also limits to this comparison. The lecture identifies Q = 1 as a jobbing characteristic, while the case sources do not establish the quantity of each sample order. A sample order serving several destinations may differ from a single-unit job. In addition, documents and operations can potentially be reused: slide 8 distinguishes pattern-making time for repeat samples from new samples. It would therefore be inaccurate to assume that every job is entirely new or unstandardised. [3, p. 3; 5, slides 7–8]",
+    "new": "The case sources do not establish quantity per sample-development job or the frequency of similar orders. Shipment destinations in slide 7 do not establish job quantity, so Q = 1 remains unverified. Slide 8 distinguishes repeat from new samples and gives 0.5–1 day versus 1–2 days for pattern making. These are category-specific pattern-making figures, not total sample lead times. The repeat category is consistent with possible reuse, but it does not establish which documents or tasks are reused or how often orders repeat. [3, p. 3; 5, slides 7–8]"
+  },
+  {
+    "section": "4.1",
+    "reason": "Remove repeated counterpoint after the conclusion; place supporting qualification before the conclusion.",
+    "old": "The new/repeat distinction provides a useful counterpoint. Slide 8 gives 0.5–1 day for repeat-sample pattern making and 1–2 days for new-sample pattern making. These are category-specific pattern-making figures, not total sample lead times. They indicate some reuse and different development conditions, which prevents an overstatement that every sample is wholly new. [5, slide 8]",
+    "new": ""
+  },
+  {
+    "section": "4.2",
+    "reason": "Do not imply BOM and material preparation begin only after sample approval.",
+    "old": "An approved sample is therefore only one component of production readiness. [2, pp. 4–5; 3, p. 11]",
+    "new": "An approved sample is therefore only one component of production readiness. BOM preparation and material ordering already appear at development intake; sample approval must be aligned with the applicable documents, rather than treated as the starting point of all preparation. [2, pp. 4–5; 3, p. 11; 5, slides 6–8]"
+  },
+  {
+    "section": "4.2",
+    "reason": "Clarify that the proposal concerns production acceptance, not creation or activation of an ERP product code.",
+    "old": "The group proposes checking sample, pattern, BOM and material criteria for consistency before releasing a product code.",
+    "new": "The group proposes checking sample, pattern, BOM and material criteria for consistency before accepting a production handoff for that code."
+  },
+  {
+    "section": "4.3 Table 3",
+    "reason": "Keep the first-20 and first-50 requirements distinct as stated in slide 10.",
+    "old": "Appearance, workmanship and dimensions before full production",
+    "new": "First 20: appearance, workmanship, dimensions; first 50: workmanship approval"
+  },
+  {
+    "section": "4.3 Table 3 source note",
+    "reason": "Disclose that the selected checkpoint summary omits the separate daily shelf AQL audit in slide 10.",
+    "old": "Source: group synthesis of [5, slides 9–11]. The last column identifies evidence needed for assessment; it does not claim that TBS lacks these records.",
+    "new": "Source: selected checkpoints from [5, slides 9–11]. Slide 10 also describes daily AQL shelf audits, separate from final PO audits in slide 11. The last column lists evidence needed for assessment, not records proven absent at TBS."
+  },
+  {
+    "section": "4.3",
+    "reason": "Condense repeated explanation of the table while retaining decision-level analysis and source scope.",
+    "old": "The checkpoints answer different disposition questions. IQC can trigger material release or supplier action; start-up checks concern initial production acceptance; inline inspection can identify deviations during processing; end-of-line inspection concerns individual output; and final audit concerns a lot before shipment. These decisions may complement one another, but the presentation alone does not demonstrate how much each contributes. [5, slides 9–11; group interpretation]",
+    "new": "The selected checks address distinct decisions: material release, start-up acceptance, in-process deviation, individual-output screening and final lot disposition. Their complementary functions can be explained, but the presentation does not quantify each checkpoint's contribution. [5, slides 9–11; group interpretation]"
+  },
+  {
+    "section": "5.1",
+    "reason": "Represent station losses only through an explicitly assumed equivalent loss of line-running time.",
+    "old": "The loss fraction d applies to the whole line or its rate-limiting station.",
+    "new": "The fraction d is an assumed equivalent loss of line-running time; a station stoppage is represented only insofar as it reduces this effective time."
+  },
+  {
+    "section": "5.1",
+    "reason": "Equal boundary WIP does not logically imply zero filling or emptying time.",
+    "old": "Opening and closing work in process are equal, so line filling and emptying are excluded.",
+    "new": "Opening and closing WIP are assumed equal for the flow balance. Separately, the steady-flow capacity convention excludes line filling and emptying."
+  },
+  {
+    "section": "5.1 Table 6",
+    "reason": "State the station lower bound on the scrap-adjusted gross target, consistently with the good-output objective.",
+    "old": "n_min = ceil(W/c*); not proof of a feasible allocation",
+    "new": "n_min = ceil(W/c_req,g) for the gross target; a lower bound, not proof of feasibility"
+  },
+  {
+    "section": "5.2",
+    "reason": "The numerator is summed idle station-time, not elapsed line time.",
+    "old": "Unallocated time across the three stations decreases from 1.8 to 0.3 minutes per cycle.",
+    "new": "Summed idle station-time decreases from 1.8 to 0.3 station-minutes per cycle."
+  },
+  {
+    "section": "5.2",
+    "reason": "Use exact gross required cycle for target feasibility and the matching station bound.",
+    "old": "The preliminary target gives c* = 420/140 = 3.00 minutes and n_min = ceil(8.4/3.00) = 3. B0 exceeds that cycle; B1 meets it. With one scrap per shift, 141 gross units are required for 140 good units. The gross cycle limit becomes 420/141 ≈ 2.98 minutes, which B1 still meets in a full shift. The 21-unit difference is theoretical capacity within Dataset S, not a promised TBS improvement; implementation would require equipment, skill, quality, space and safety checks.",
+    "new": "Before allowing for scrap, c* = 420/140 = 3.00 minutes. With one scrap, 140 good units require 141 gross, giving c_req,g = 420/141 ≈ 2.98 minutes and n_min = ceil(8.4/(420/141)) = 3. B0 fails this gross-cycle limit; B1 meets it. Feasibility uses the exact ratio, not its rounded display. The 21-unit difference is theoretical capacity within S, not a promised TBS improvement; implementation would require equipment, skill, quality, space and safety checks."
+  },
+  {
+    "section": "5.3",
+    "reason": "Use the same gross requirement for the low-time shift and preserve the lower-bound limitation.",
+    "old": "Shift 5 has only 378 minutes. Its preliminary required cycle is 378/140 = 2.70, giving n_min = ceil(8.4/2.70) = 4. Merely reallocating tasks across three stations cannot meet the target with unchanged work content and other conditions. Including one scrap tightens the gross limit to 378/141 ≈ 2.68 minutes. Four is a lower bound, not proof that a four-station configuration is feasible. [4, pp. 26–27; 8]",
+    "new": "Shift 5 has only 378 minutes. The preliminary cycle is 378/140 = 2.70 minutes; with one scrap, the gross-cycle limit is c_req,g = 378/141 ≈ 2.68. The consistent bound is n_min = ceil(8.4/(378/141)) = 4. Thus three stations cannot meet the target merely by reallocating unchanged work. Four remains a lower bound, not proof of a feasible four-station allocation. [4, pp. 26–27; 8]"
+  },
+  {
+    "section": "5.3",
+    "reason": "A pooled rate calculation is an upper comparison, not a validated executable schedule.",
+    "old": "Pooling all 2,032.8 minutes and rounding only once would give floor(2,032.8/2.9) = 700, a different boundary convention. It does not replace the agreed schedule.",
+    "new": "Pooling all 2,032.8 minutes and rounding only once gives floor(2,032.8/2.9) = 700 as a rate-based upper comparison. It is not a validated schedule: carrying work across boundaries and associated timing would need separate modelling. It does not replace the agreed per-shift convention."
+  },
+  {
+    "section": "5.4",
+    "reason": "Separate model-defined quality identities from the lecture's utilisation concept.",
+    "old": "G/G_max is not measured utilisation here because equality was imposed by assumption. [8–9]",
+    "new": "The ratio G/G_max equals 1 by construction and therefore supplies no independent utilisation measurement. [8; 9, p. 50]"
+  },
+  {
+    "section": "5.4",
+    "reason": "Do not describe the available material as binding at the realised 698-gross schedule, or add overlapping target gaps.",
+    "old": "The schedule permits only 698 gross, while initial supply is only 700 kits. The target is infeasible under these conditions, even at calculated capacity. [8]",
+    "new": "The schedule permits only 698 gross and leaves two kits unused, so material supply is not binding at that output. Separately, 700 kits are insufficient for the 705-gross target requirement. Time capacity and supply each fail a necessary target condition; their gaps must not be added as independent lost output. [8]"
+  },
+  {
+    "section": "5.4",
+    "reason": "Use the cohort classified at the output check, without assuming starts and completions are identical units when WIP exists.",
+    "old": "The 99.28% final yield describes the outcome of the 698 units started in S after successful rework.",
+    "new": "The 99.28% final yield describes the outcome of the 698 gross units classified at the model's output check, including successful rework."
+  },
+  {
+    "section": "7",
+    "reason": "Keep the conclusion consistent with the qualified classification argument in 4.1.",
+    "old": "Sample development shares jobbing characteristics through specific requirements and coordination by job; checkpoints supply acceptance information and some feedback routes.",
+    "new": "Requirement-specific sample work supports selected jobbing characteristics; its documents and reviews explain coordination, while checkpoints supply acceptance information and some feedback routes."
+  },
+  {
+    "section": "7",
+    "reason": "Carry the binding-versus-target distinction into the conclusion.",
+    "old": "Material supply also constrains feasibility.",
+    "new": "Materials are nonbinding at 698 gross but independently insufficient for the 705 gross needed to deliver 700 good units."
+  },
+  {
+    "section": "References [9]",
+    "reason": "Remove an explanatory notation aside from the bibliography; work content is already defined in 5.1.",
+    "old": " W in this report denotes work content, defined separately for Dataset S.",
+    "new": ""
+  }
+]

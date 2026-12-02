@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id":"k0","type":"text","text":"# PHẦN 4 · ĐỐI CHIẾU CASE TBS\n4 trang: từ phát triển mẫu đến sản xuất và các bước kiểm chất lượng.","x":0,"y":0,"width":450,"height":150,"color":"4"},
+    {"id":"k1","type":"text","text":"## C4 · Phát triển mẫu và jobbing\nSlide 7–8: yêu cầu mẫu → BOM/rập → may/duyệt mẫu.\nCó đặc điểm làm theo yêu cầu riêng; chưa biết Q từng lệnh mẫu.\nKhông phân loại toàn TBS là jobbing.","x":-550,"y":240,"width":440,"height":210,"color":"2"},
+    {"id":"k2","type":"text","text":"## C3/C4 · Bàn giao sang sản xuất\nMẫu được duyệt, BOM/rập và vật tư đạt IQC trở thành đầu vào công đoạn sau.\nHỏi: ai nhận tiêu chuẩn nào và ai xử lý sai lệch?\nChưa đo tốc độ hoặc hiệu quả bàn giao.","x":-70,"y":240,"width":440,"height":230,"color":"3"},
+    {"id":"k3","type":"text","text":"## C3 · Kiểm chất lượng và phản hồi\nSlide 9–11: IQC; kiểm 20/50 đầu; inline ≥5/công đoạn/ca; 100% cuối chuyền; final AQL.\nCác bước có chức năng khác nhau. Chưa có dữ liệu lỗi để chứng minh hiệu quả.","x":410,"y":240,"width":440,"height":230,"color":"5"},
+    {"id":"k4","type":"text","text":"## C5 · Cầu sang phần tính\nCó khu may/ráp trong ghi chép, nhưng không có thời gian trạm của cùng mã.\nKhông kết luận bottleneck TBS. Phần 5 giải bài toán cụm may/ráp do nhóm xây dựng.","x":-70,"y":540,"width":440,"height":205,"color":"1"},
+    {"id":"k5","type":"file","file":"boards/04_KNOWLEDGE_BOARD.md","x":-550,"y":540,"width":440,"height":270}
+  ],
+  "edges": [
+    {"id":"ke1","fromNode":"k0","fromSide":"bottom","toNode":"k1","toSide":"top"},
+    {"id":"ke2","fromNode":"k0","fromSide":"bottom","toNode":"k2","toSide":"top"},
+    {"id":"ke3","fromNode":"k0","fromSide":"bottom","toNode":"k3","toSide":"top"},
+    {"id":"ke4","fromNode":"k2","fromSide":"bottom","toNode":"k4","toSide":"top"},
+    {"id":"ke5","fromNode":"k1","fromSide":"bottom","toNode":"k5","toSide":"top"}
+  ]
+}

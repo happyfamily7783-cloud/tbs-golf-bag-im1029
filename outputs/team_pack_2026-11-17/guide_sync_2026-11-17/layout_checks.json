@@ -1,0 +1,50 @@
+{
+  "huy": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  },
+  "dam": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  },
+  "thanh": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  },
+  "doan": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  },
+  "nhat": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  },
+  "long": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  },
+  "xuan": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  },
+  "tuan": {
+    "pages": 2,
+    "outside_page_words": [],
+    "text_present_all_pages": true,
+    "no_replacement_chars": true
+  }
+}

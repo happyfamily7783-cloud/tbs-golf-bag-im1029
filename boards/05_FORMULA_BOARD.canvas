@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id":"f0","type":"text","text":"# PHẦN 5 · CỤM MAY/RÁP G‑01\n3 trang định lượng. Bộ số do nhóm xây dựng để áp dụng C5/C1, không phải số TBS.","x":0,"y":0,"width":500,"height":155,"color":"4"},
+    {"id":"f1","type":"text","text":"## Đầu vào của bài toán\nA–H (phút/cụm): 1,4 · 0,6 · 0,9 · 1,0 · 1,5 · 0,4 · 1,2 · 1,4\nW = 8,4; 3 trạm; T0 = 420 phút/ca; mục tiêu 140 cụm tốt/ca.","x":-550,"y":225,"width":430,"height":190,"color":"2"},
+    {"id":"f2","type":"text","text":"## Công thức lõi · C5/C1\nc* = T/q; n_min = ceil(W/c*)\ns_j = tổng t_i tại trạm j; c = max(s_j)\nG_max = floor(T/c) gross/ca\nL = (n·c−W)/(n·c)×100%\nGood Q = gross G − scrap X","x":-60,"y":225,"width":480,"height":245,"color":"3"},
+    {"id":"f3","type":"text","text":"## B0 · AB/CDE/FGH\nTải 2,0 / 3,4 / 3,0 phút/cụm.\nc = 3,4; G_max = 123 gross/ca; L = 17,65%.\nKhông đạt nhịp mục tiêu 3,00.","x":-550,"y":540,"width":430,"height":210,"color":"1"},
+    {"id":"f4","type":"text","text":"## B1 · ABC/DEF/GH\nTải 2,9 / 2,9 / 2,6 phút/cụm.\nc = 2,9; G_max = 144 gross/ca; L = 3,45%.\nĐạt nhịp trong bộ số.","x":-60,"y":540,"width":430,"height":210,"color":"5"},
+    {"id":"f5","type":"text","text":"## Ca 5 và chất lượng\nT = 378 phút; n_min = 4; B1 cho 130 gross, 129 good.\nNăm ca: 698 gross − 5 scrap = 693 good, thiếu 7.\nKế hoạch cần 705 gross để có 700 good nếu 1 scrap/ca.","x":430,"y":540,"width":430,"height":210,"color":"6"},
+    {"id":"f6","type":"file","file":"boards/05_FORMULA_BOARD.md","x":430,"y":225,"width":430,"height":245}
+  ],
+  "edges": [
+    {"id":"fe1","fromNode":"f0","fromSide":"bottom","toNode":"f1","toSide":"top"},
+    {"id":"fe2","fromNode":"f0","fromSide":"bottom","toNode":"f2","toSide":"top"},
+    {"id":"fe3","fromNode":"f2","fromSide":"bottom","toNode":"f3","toSide":"top"},
+    {"id":"fe4","fromNode":"f2","fromSide":"bottom","toNode":"f4","toSide":"top"},
+    {"id":"fe5","fromNode":"f2","fromSide":"bottom","toNode":"f5","toSide":"top"},
+    {"id":"fe6","fromNode":"f0","fromSide":"bottom","toNode":"f6","toSide":"top"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "main_text_pages": 17,
+  "reference_pages": 1,
+  "appendix_pages": 1,
+  "total_pages": 19,
+  "gross_total": 698,
+  "good_total": 693,
+  "table_sequence": "1–10 verified",
+  "outside_page_words": 0,
+  "loss_threshold_percent": "2.64",
+  "guide_docs": 8,
+  "visual_review": "all 19 report pages and 16 guide pages inspected",
+  "native_docs_main_pages": 17,
+  "native_docs_total_pages": 19,
+  "native_guide_pages_each": 2,
+  "sharing": "all verified",
+  "tracker_updates": "coordinator updates on member feedback"
+}

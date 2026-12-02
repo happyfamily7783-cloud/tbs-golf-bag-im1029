@@ -1,0 +1,354 @@
+{
+  "huy": [
+    {
+      "old": "Phân biệt bằng chứng phân loại với cách tổ chức việc: có BOM, routing hay review chưa đủ để kết luận jobbing. Cỡ lệnh mẫu chưa biết; không khẳng định mọi job có Q=1.",
+      "new": "Phân biệt tiêu chí phân loại với cách tổ chức: BOM/routing/review riêng lẻ chưa đủ chứng minh jobbing. Chưa biết số lượng mỗi job hoặc tần suất lặp; nơi gửi mẫu không cho biết Q, nên không khẳng định Q=1."
+    },
+    {
+      "old": "4.1 khoảng 1,25 trang: nêu đơn vị phân tích là công việc phát triển mẫu, không phải cả TBS. Đối chiếu tính theo yêu cầu riêng và sự khác nhau giữa mẫu mới/mẫu lặp với tiêu chí jobbing.",
+      "new": "4.1 khoảng 1,25 trang: giới hạn đơn vị phân tích ở phát triển mẫu. Đối chiếu yêu cầu riêng với C4; slide 8 phân biệt mẫu lặp/mới, nhưng chưa chứng minh tài liệu nào được tái dùng hay mức lặp đơn hàng."
+    },
+    {
+      "old": "Slide TBS 7–8: yêu cầu, rập, BOM, mẫu và review; ghi chép chuyến đi dùng để đặt bối cảnh.",
+      "new": "[5] slide TBS 7–8: yêu cầu, rập/BOM, mẫu và review. 0,5–1 ngày so với 1–2 ngày là thời gian làm rập mẫu lặp/mới, không là tổng lead time; không cộng các lịch khác phạm vi."
+    },
+    {
+      "old": "C4 Jobbing and Batch tr. 3, 11: tiêu chí phân loại và hồ sơ công việc.",
+      "new": "[3] C4 Jobbing and Batch tr. 3, 11. Giữ số nguồn theo References của report mẫu."
+    },
+    {
+      "old": "4.4 khoảng 0,75 trang: tổng hợp ba đối chiếu vào bảng nguyên tắc – chứng cứ – kết luận/giới hạn; nhận nội dung 4.2/4.3 của Đoàn và Nhật.",
+      "new": "4.4 khoảng 0,75 trang: nhận kết 4.2/4.3, tổng hợp bảng Nguyên tắc – Chứng cứ – Kết luận/giới hạn. Mẫu, BOM/vật tư có thể chuẩn bị song song; quy tắc QC mô tả thiết kế kiểm, chưa chứng minh hiệu quả."
+    },
+    {
+      "old": "Nhận sơ đồ từ Thành Khôi; nhận kết luận 4.2/4.3; bàn giao cầu nối cho Long.",
+      "new": "Nhận nền case từ Thành Khôi; nhận Đoàn 4.2 và Nhật 4.3. Chuyển cho Long câu hỏi định lượng và danh sách dữ liệu chuyền thật còn thiếu, không gán bộ S thành dữ liệu bù cho TBS."
+    },
+    {
+      "old": "4.1 Sample Development and Jobbing Characteristics",
+      "new": "4.1 Sample development and jobbing characteristics"
+    },
+    {
+      "old": "4.4 Synthesis, Evidence Limits and the Quantitative Question",
+      "new": "4.4 Limits of the comparison and the line balancing question"
+    },
+    {
+      "old": "Hai câu chuyển riêng: 4.1 → 4.2 và kết 4.4 → mở 5.1.",
+      "new": "Hai câu chuyển 4.1 → 4.2 và 4.4 → 5.1; bảng tổng hợp dùng kết luận đã thống nhất với Đoàn/Nhật. Cầu sang S là chuyển tầng bằng chứng, không suy TBS mất cân bằng."
+    },
+    {
+      "old": "Không lấy số S làm kết quả TBS. Không gọi bộ tài liệu làm việc là bằng chứng phối hợp hiệu quả.",
+      "new": "Không lấy số S làm kết quả TBS hoặc gọi hồ sơ là bằng chứng phối hợp hiệu quả. Kết luận dùng “selected jobbing characteristics”, không phân loại toàn TBS là jobbing."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551245 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551245 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ],
+  "doan": [
+    {
+      "old": "Lần theo mẫu được duyệt → rập/BOM và yêu cầu → vật tư/IQC → đầu vào sản xuất. Nêu chức năng từng đầu ra và thông tin người nhận cần.",
+      "new": "Lần theo các luồng liên kết: BOM và đặt vật tư đã xuất hiện từ nhận phát triển; mẫu duyệt phải khớp phiên bản rập/BOM, yêu cầu vật tư và chỉ dẫn áp dụng. Không vẽ như mọi chuẩn bị chỉ bắt đầu sau duyệt mẫu."
+    },
+    {
+      "old": "Phân tích cơ chế có điều kiện: thay đổi mẫu có thể kéo theo thay đổi nhiều hồ sơ; nếu phiên bản không đồng nhất, người nhận có thể dùng yêu cầu khác mẫu duyệt. Đây là rủi ro phân tích, không là sự cố đã ghi nhận tại TBS.",
+      "new": "Phân tích có điều kiện: đổi mẫu có thể đòi hỏi cập nhật nhiều hồ sơ; lệch phiên bản có thể gây khác biệt yêu cầu. Đây là rủi ro suy luận, chưa là sự cố TBS. Đề xuất kiểm trước khi chấp nhận bàn giao sản xuất, không gọi là kích hoạt mã ERP."
+    },
+    {
+      "old": "C3 Process design tr. 4–5: cấu trúc sản phẩm, chất lượng, thiết bị, sản lượng và quyết định quá trình.",
+      "new": "[2] C3 tr. 4–5: quyết định process design; [3] C4 tr. 11: BOM/routing. [5] slide 6–8 cho trình tự chuẩn bị, slide 9–10 cho đầu vào/QC; ghi chép chỉ hỗ trợ đúng phạm vi."
+    },
+    {
+      "old": "C4 tr. 11: BOM, routing và nguồn lực. Slide TBS 6–10; ghi chép giai đoạn mẫu/kỹ thuật.",
+      "new": "Theo số nguồn chung của report. Không gắn C3/C4 như bằng chứng rằng TBS thực hiện hiệu quả hoặc rằng R&D quyết định mọi máy/layout."
+    },
+    {
+      "old": "Nối 4.1 của Huy với 4.3 của Nhật; gửi điểm bàn giao cho Thành Khôi.",
+      "new": "Nhận Huy 4.1; bàn giao cho Nhật các đầu vào và tiêu chuẩn cần chấp nhận. Gửi Thành Khôi các trường checklist: mã/mẫu duyệt, phiên bản tài liệu, vật tư và liên hệ xử lý sai lệch."
+    },
+    {
+      "old": "4.2 From Approved Samples to Production Inputs",
+      "new": "4.2 Turning an approved sample into production inputs"
+    },
+    {
+      "old": "Production readiness requires the approved sample, technical documents and material requirements to refer to a consistent release. The next question is how quality checkpoints support acceptance and feedback across these interfaces.",
+      "new": "BOM preparation and material ordering begin during development intake. Production readiness requires the approved sample and applicable technical and material records to remain consistent; quality checkpoints then support acceptance and feedback."
+    },
+    {
+      "old": "Danh sách ngắn thông tin cần bàn giao để Thành Khôi thiết kế checklist Phần 6; chỉ thêm bảng nếu không trùng bảng Phần 3.",
+      "new": "Bàn giao danh sách trường cho checklist Phần 6; ghi rõ đây là đề xuất, chưa là form/quyền phê duyệt TBS đã xác minh. Không thêm bảng lặp lại sơ đồ Phần 3."
+    },
+    {
+      "old": "Tên người/bộ phận chịu trách nhiệm và quyền phê duyệt chưa có nguồn thì không tự điền như sự thật.",
+      "new": "Chưa có hồ sơ cùng mã liên kết mẫu–BOM/rập–chỉ dẫn–kết quả; không kết luận có lỗi bàn giao hoặc tự gán chủ sở hữu/quyền phê duyệt."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551255 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551255 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ],
+  "nhat": [
+    {
+      "old": "Phân biệt vật tư/IQC; sản phẩm đầu; kiểm trong quá trình; kiểm 100% cuối chuyền; final audit AQL theo PO. Giải thích đối tượng, thời điểm và quyết định của từng lớp.",
+      "new": "Tách IQC; start-up; inline; kiểm 100% cuối chuyền; daily AQL trên kệ; final audit theo PO. Slide 10: 20 đầu kiểm ngoại quan, workmanship và kích thước; 50 đầu duyệt workmanship. Daily shelf AQL khác final PO audit ở slide 11."
+    },
+    {
+      "old": "Thảo luận đánh đổi nguồn lực kiểm và nhu cầu hành động sau kiểm. Không định lượng chi phí/hiệu quả khi chưa có dữ liệu.",
+      "new": "Với mỗi lớp, nêu đối tượng/thời điểm/quyết định và chứng cứ còn cần. Nếu bảng chỉ chọn vài checkpoint, ghi “selected checkpoints”; không coi việc nhóm chưa có hồ sơ là TBS không có hồ sơ."
+    },
+    {
+      "old": "C3 tr. 3: QC như hoạt động hỗ trợ. Slide TBS 9–11: IQC, kiểm đầu, inline, cuối chuyền và AQL.",
+      "new": "[2] C3 tr. 3: QC hỗ trợ hệ thống; [5] slide 9: IQC và phản hồi mua hàng/nhà cung cấp; slide 10: start-up/inline/cuối chuyền/daily shelf AQL; slide 11: final PO audit. Giữ số nguồn chung."
+    },
+    {
+      "old": "Nhận bàn giao 4.2 từ Đoàn; gửi kết luận cho 4.4 của Huy và Phần 6 của Thành Khôi.",
+      "new": "Nhận chuẩn bàn giao từ Đoàn 4.2; gửi Huy kết luận về các quyết định kiểm khác nhau, gửi Thành Khôi trường phản hồi cho checklist. Không chuyển tỷ lệ lỗi của S thành bằng chứng hiệu quả các checkpoint TBS."
+    },
+    {
+      "old": "4.3 Quality Control and Feedback Across the Process",
+      "new": "4.3 Quality control as a support and feedback activity"
+    },
+    {
+      "old": "Một kết luận ngắn cho bảng 4.4 của Huy và các trường thông tin phản hồi đề xuất cho Thành Khôi.",
+      "new": "Bảng checkpoint hoặc đoạn phân tích phải giữ tách 20/50, daily AQL/final PO audit. Gửi Huy kết luận về thiết kế kiểm và giới hạn; gửi Thành Khôi trường xử lý sai lệch do nhóm đề xuất."
+    },
+    {
+      "old": "Không cộng 20 và 50 thành 70 sản phẩm độc lập; không nhân A–H của S với tần suất inline như các công đoạn TBS.",
+      "new": "Không cộng 20+50 thành 70 sản phẩm độc lập; đối tượng có thể chồng lấp nhưng tiêu chí kiểm khác nhau. Không nhân A–H giả định với tần suất inline như công đoạn TBS."
+    },
+    {
+      "old": "Kiểm 100% không chứng minh không sót lỗi. Quy tắc kiểm không phải tỷ lệ lỗi đo được.",
+      "new": "Kiểm 100% không chứng minh không sót lỗi; AQL không là tỷ lệ lỗi thực đo. Chỉ kết luận chức năng kiểm được mô tả, chưa có dữ liệu cùng mã/chuyền để định lượng hiệu quả."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551284 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551284 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ],
+  "long": [
+    {
+      "old": "Nêu thiết bị/người linh hoạt, rework ngoài ba trạm, 1 scrap/ca, WIP đầu/cuối bằng nhau. Năng lực là mô hình dòng ổn định; chưa tính tổn thất ngoài thời gian việc/d.",
+      "new": "Nêu giả định thiết bị/người linh hoạt; rework ngoài ba trạm trong cùng ca, đủ năng lực và không dùng thêm nguyên bộ; 1 scrap/ca. WIP đầu/cuối bằng nhau để cân bằng dòng; riêng giả định steady-flow loại filling/emptying, không suy từ WIP."
+    },
+    {
+      "old": "5.2 khoảng 1 trang: B0=AB/CDE/FGH có tải 2,0/3,4/3,0; B1=ABC/DEF/GH có tải 2,9/2,9/2,6. Tính c=max tải; G_max=floor(T/c); L=(n*c−W)/(n*c).",
+      "new": "5.2 khoảng 1 trang: B0=AB/CDE/FGH tải 2,0/3,4/3,0; B1=ABC/DEF/GH tải 2,9/2,9/2,6. c=max(s_j); G_max=floor(T/c); L=(n*c−W)/(n*c)×100%. n*c−W là station-minutes/cycle, không là phút dừng chuyền."
+    },
+    {
+      "old": "Kết quả chốt: B0 123 gross, L=17,65%; B1 144 gross, L=3,45%. Nhịp sơ bộ 3,00; xét 1 scrap cần 141 gross và nhịp 420/141≈2,98.",
+      "new": "Giữ B0: c=3,4, gross=123, L=17,65%; B1: c=2,9, gross=144, L=3,45%. Idle cộng các trạm: 1,8 → 0,3 station-minutes/cycle. Chưa xét scrap c*=420/140=3,00; có 1 scrap dùng c_req,g=420/141≈2,98 và n_min=ceil(8,4/(420/141))=3; tính bằng tỷ số chính xác."
+    },
+    {
+      "old": "C5 tr. 18, 26–29: cycle time, required cycle, cận dưới số trạm và balance loss. C1 tr. 40, 44, 50: khái niệm capacity/utilisation.",
+      "new": "[4] C5 tr. 18, 21, 23, 26–29: tải/chu kỳ, lower bound, balance loss; [9] C1 tr. 40, 44, 50: capacity/utilisation. [8] S: T=T0(1−d), floor, scrap và các cân bằng là quy ước mô hình, không nguyên văn tất cả từ bài giảng."
+    },
+    {
+      "old": "Nhận cầu nối từ Huy; thống nhất ký hiệu cho Xuân Khôi và Tuấn Khôi.",
+      "new": "Nhận Huy cầu chuyển tầng bằng chứng. Bàn giao Xuân/Tuấn bảng ký hiệu: T0/T/d, W/n/s_j/c, c_req,g=T/(q+X), G_max/G, D/F/R/X/Q, K/k/U; thống nhất cùng cohort và kỳ."
+    },
+    {
+      "old": "5.1 Model Boundary Inputs and Calculation Method",
+      "new": "5.1 Inputs and operating assumptions"
+    },
+    {
+      "old": "5.2 Comparing Two Three Station Allocations",
+      "new": "5.2 Two allocations with the same three stations"
+    },
+    {
+      "old": "Bảng ký hiệu thống nhất cho Xuân Khôi/Tuấn Khôi. Công thức chất lượng và vật tư là định nghĩa mô hình, không gán toàn bộ cho C5.",
+      "new": "Kèm công thức c_req,g=T/(q+X), n_min=ceil(W/c_req,g) và điều kiện: lower bound chưa chứng minh phân việc khả thi. d là mất thời gian chạy tương đương cấp chuyền; dừng một trạm chỉ được biểu diễn khi làm giảm thời gian hiệu dụng đó."
+    },
+    {
+      "old": "L là balance loss, không là downtime. G_max không tự là output đo được. Mỗi ca làm tròn riêng; không gộp phút dư giữa ca.",
+      "new": "L không là downtime; d không là tỷ lệ dừng tùy ý một trạm. G_max là năng lực lý thuyết; lịch đặt G=G_max, không là output/utilisation đo được. Loại tổn thất ngoài thời gian việc/d là giả định, không bằng chứng chúng không tồn tại."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551267 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551267 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ],
+  "xuan": [
+    {
+      "old": "Nêu G được đặt bằng G_max, không suy utilisation=100%. Làm tròn whole units riêng từng ca; không cộng phút rồi mới floor để thay 698 bằng 700.",
+      "new": "Lịch đặt G=G_max; tỷ số bằng 1 theo cách dựng, không là đo utilisation. Floor từng ca cho 698 gross. Gộp 2.032,8 phút rồi floor cho 700 chỉ là so sánh theo tốc độ, chưa là lịch mang việc/phút dư qua ca được kiểm chứng."
+    },
+    {
+      "old": "Giải thích ca 5: c*=378/140=2,70; n_min=ceil(8,4/2,70)=4. Bốn là cận dưới, chưa là phương án triển khai. Phân biệt đạt mục tiêu từng ca và tổng năm ca.",
+      "new": "Ca 5: nhịp sơ bộ 378/140=2,70; có 1 scrap phải dùng c_req,g=378/141≈2,68 và n_min=ceil(8,4/(378/141))=4. Dùng tỷ số chính xác; 4 là cận dưới, chưa là cấu hình khả thi. Tách mục tiêu từng ca khỏi tổng năm ca."
+    },
+    {
+      "old": "C5 tr. 26–27 cho nhịp và cận dưới số trạm; C1 cho sự khác nhau capacity/output.",
+      "new": "[4] C5 tr. 26–27: required cycle và lower bound; [9] C1 tr. 40, 44, 50: capacity/output/utilisation. [8] S/CSV sở hữu các giá trị, phép floor theo ca và giả định loss; không lấy bài giảng làm nguồn số liệu S."
+    },
+    {
+      "old": "Nhận B1/ký hiệu từ Long; chuyển tổng gross/good và điều kiện thời gian cho Tuấn Khôi.",
+      "new": "Nhận Long c=2,9, c_req,g và d mất phút tương đương cấp chuyền. Chuyển Tuấn bảng G/Q/X theo từng ca, tổng 698/693/5 và thời gian 2.032,8; đối chiếu cùng kỳ/cohort trước khi tính yield/vật tư."
+    },
+    {
+      "old": "5.3 Five Shift Capacity and Assumed Output",
+      "new": "5.3 Five shift capacity and assumed output"
+    },
+    {
+      "old": "Bàn giao tổng 698/693 và điều kiện thời gian cho Tuấn Khôi. Có thể thêm ngưỡng d≤2,64% từ 141×2,9=408,9 phút; đó là phép suy từ S, không dữ liệu mới.",
+      "new": "Bàn giao ngưỡng thời gian: 141×2,9=408,9 phút; d≤1−408,9/420≈2,64%, tối đa 11,1 phút mất. Vì thế ca 2% đạt 140 good, ca 4%/10% không; điều kiện gồm vật tư và rework đủ năng lực."
+    },
+    {
+      "old": "Không lấy tỷ lệ đạt kế hoạch làm utilisation. Không mô tả d như dừng riêng một trạm bất kỳ.",
+      "new": "Không lấy attainment làm utilisation; không đổi 698 thành 700 bằng gộp phút. d không mô tả mọi dừng trạm như nhau. Nêu kết quả đạt tổng không tự chứng minh đạt từng hạn giao ca."
+    },
+    {
+      "old": "Bản tiếng Anh khoảng 1 trang với bảng năm cột: ca, T, gross, good, lệch.",
+      "new": "Bản tiếng Anh khoảng 1 trang, bảng gồm ca, d, T, gross G, good Q, Q−140 theo report mẫu. Kèm lower bound ca 5 và ngưỡng loss; không chép lại toàn bộ B0/B1."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551256 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551256 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ],
+  "tuan": [
+    {
+      "old": "Cùng cohort: 698 gross=676 first-pass+22 lỗi; 22=17 sửa+5 scrap; good=676+17=693. Rework không là gross mới.",
+      "new": "Cohort là 698 gross được phân loại tại kiểm đầu ra: 676 qua lần đầu +22 lỗi; 22=17 sửa+5 scrap; Q=676+17=693. Không gọi mặc nhiên là 698 bắt đầu trong kỳ khi có WIP; rework không là gross mới."
+    },
+    {
+      "old": "700 good trong năm ca với 5 scrap cần ít nhất 705 gross/705 bộ; lịch chỉ 698 gross và cấp 700 bộ nên không khả thi. Bù thêm 7 good, giả định 1 scrap mới: 8 gross, 23,2 phút chạy thuần; dùng 2 bộ còn và thêm 6 bộ.",
+      "new": "700 good/5 ca với 5 scrap cần ≥705 gross/kits. Lịch chỉ 698 gross nên còn 2/700 kits: vật tư chưa binding tại output đó, nhưng riêng 700 kits vẫn thiếu so mục tiêu 705. Không cộng gap công suất 7 với gap vật tư 5 thành 12."
+    },
+    {
+      "old": "Bộ S/CSV năm ca; nhận bảng tổng từ Xuân Khôi.",
+      "new": "[8] Bộ S/CSV: cân bằng, cohort và toàn bộ số giả định; nhận tổng từ Xuân. Nếu nhắc utilisation, dùng [9] C1 tr. 50 cho khái niệm; G/G_max=1 là do lịch đặt, không là phép đo."
+    },
+    {
+      "old": "Các cân bằng và FPY/yield/attainment là định nghĩa và phép tính nhóm; quy tắc QC của TBS không là nguồn tỷ lệ lỗi S.",
+      "new": "Các tỷ lệ FPY/yield/attainment và cân bằng được định nghĩa trong S; quy tắc QC TBS không là nguồn tỷ lệ lỗi S. Giữ số nguồn chung của report, không tự gán toàn bộ công thức cho C5."
+    },
+    {
+      "old": "Nhận bảng năm ca từ Xuân Khôi; chuyển kết luận khả thi cho Thành Khôi viết Phần 6–7.",
+      "new": "Nhận Xuân bảng năm ca 698 gross/693 good/5 scrap; xác nhận với Long quy ước rework và k=1 bộ/cụm gross. Chuyển Thành Khôi kết luận vật tư còn 2 tại lịch thực hiện nhưng thiếu so target; gửi Đàm đúng ba tỷ lệ/mẫu số."
+    },
+    {
+      "old": "5.4 Quality Material Balance and Target Feasibility",
+      "new": "5.4 Quality material balance and target feasibility"
+    },
+    {
+      "old": "Gửi kết luận ràng buộc cho Thành Khôi viết Phần 6/7; gửi ba mẫu số cho Đàm để slides ghi đúng ý nghĩa.",
+      "new": "Đợt bù riêng: thêm 1 scrap để lấy 7 good cần 8 gross, 8×2,9=23,2 phút chạy thuần, dùng 2 kits còn +6 kits mới. Gửi Thành Khôi/Đàm tổng mở rộng 706 gross/700 good/6 scrap, tách kỳ khỏi 705 gross/5 scrap của kế hoạch gốc."
+    },
+    {
+      "old": "23,2 phút chỉ là chạy thuần, chưa tính khởi động/QC/người/rework; không gọi là lịch tăng ca hoàn chỉnh.",
+      "new": "23,2 phút chưa tính khởi động, QC, nhân lực/rework hoặc giao vật tư; chưa là lịch tăng ca hoàn chỉnh. Rework đủ năng lực/không thêm nguyên bộ là giả định, không suy chi phí bằng 0."
+    },
+    {
+      "old": "705 gross cho năm ca có 5 scrap; nếu thêm đợt bù có 1 scrap thì tổng gross là 706. Hai phạm vi không mâu thuẫn.",
+      "new": "Không diễn giải 700 kits là nguyên nhân trực tiếp gây thiếu ở mức 698 gross còn dư 2. Hai kiểm tra cần thiết cho target có thể cùng không đạt; các gap không là hai lượng mất độc lập."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551259 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551259 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ],
+  "dam": [
+    {
+      "old": "Dựng mạch: câu hỏi và phạm vi → sơ đồ hệ thống → ba đối chiếu → S và điều kiện → B0/B1 → năm ca/chất lượng/vật tư → khuyến nghị/kết luận. Số slide tùy thời lượng chưa được xác nhận.",
+      "new": "Mạch: RQ/phạm vi → hệ thống → ba đối chiếu → S/giả định → B0/B1 → năm ca → chất lượng/vật tư → khuyến nghị. Chỉ dùng report đã sửa 17/11; số slide theo thời lượng chưa chốt."
+    },
+    {
+      "old": "Trực quan hóa ba hình chính: sơ đồ quy trình, thanh tải B0/B1, bảng/biểu đồ gross-good năm ca. Đặt nguồn và đơn vị ngay trên slide, giải thích thêm trong speaker notes.",
+      "new": "Dùng sơ đồ luồng song song (không nói mọi BOM/vật tư bắt đầu sau duyệt mẫu); thanh tải B0/B1; bảng năm ca. QC phân biệt kiểm 20/50, daily shelf AQL và final PO audit. Nguồn/đơn vị trên slide, điều kiện trong notes."
+    },
+    {
+      "old": "Nhận report và bảng/hình đã được Thành Khôi duyệt; mỗi tác giả 4/5 chịu trách nhiệm nội dung phần mình.",
+      "new": "Nhận bản nội dung duyệt từ Thành Khôi. Số kiểm: B0/B1 123/144 gross, balance loss 17,65%/3,45%; năm ca 698 gross, 693 good; FPY 96,85%, final yield 99,28%, attainment 99,00%. Đối chiếu Long/Xuân/Tuấn trước khi chốt."
+    },
+    {
+      "old": "Slide nguồn TBS 6–11 chỉ dùng khi được phép; ưu tiên sơ đồ nhóm tự vẽ có ghi nguồn.",
+      "new": "[5] TBS slide 6–11 cho case; [4] C5 cho lý thuyết; [8] S cho số mô hình. Dùng sơ đồ nhóm tự vẽ, giữ nguồn và giới hạn; chỉ tái dùng ảnh/slide công ty khi được phép."
+    },
+    {
+      "old": "Nhận nội dung đã duyệt từ Thành Khôi và hình/bảng từ sáu bạn Phần 4–5.",
+      "new": "Nhận Thành Khôi bản duyệt; Huy/Đoàn/Nhật xác nhận ý case, Long tải trạm/ký hiệu, Xuân bảng ca, Tuấn yield/vật tư. Khi rút chữ, giữ cả giả định và giới hạn kết luận."
+    },
+    {
+      "old": "Gửi Thành Khôi bản kiểm trước khi chốt; mọi thay đổi số liệu phải hỏi tác giả phần đó, không tự làm tròn khiến sai kết luận.",
+      "new": "Một ý bắt buộc ở slide/notes vật tư: 700 kits còn 2 tại 698 gross, nhưng target cần 705; gap 7 công suất và 5 kits không cộng thành 12. Đợt bù riêng 8 gross/23,2 phút thuần/+6 kits chưa là lịch hoàn chỉnh."
+    },
+    {
+      "old": "Không ghi kiểm 100% nghĩa là không lỗi; không gọi 99% attainment là utilisation.",
+      "new": "Không nói 100% kiểm = không lỗi, 99% attainment = utilisation, hay 4 trạm lower bound = thiết kế khả thi. Idle 1,8→0,3 là station-minutes/cycle, khác downtime."
+    },
+    {
+      "old": "Không thêm số liệu, nguồn hoặc lợi ích phần trăm để làm slide nổi bật. Chưa có thời lượng thì không coi số slide là yêu cầu của thầy.",
+      "new": "Không gọi tăng 21 gross là cải thiện TBS hoặc 693/700 là kết quả doanh nghiệp. Ghi “selected jobbing characteristics”; không suy số lượng job từ nơi gửi mẫu. Nguồn số dùng cùng References của report."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551254 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551254 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ],
+  "thanh": [
+    {
+      "old": "Phần 3: 3 trang, bối cảnh, sơ đồ năm bước, thông tin/vật tư và các điểm QC. Cấp mô tả nền cho Huy/Đoàn/Nhật, không để ba bạn kể lại toàn bộ quy trình.",
+      "new": "Phần 3: 3 trang, năm bước và luồng kỹ thuật/vật tư có thể song song; BOM/đặt vật tư có từ nhận phát triển. QC nêu riêng first 20, first 50, daily shelf AQL và final PO audit. Cấp nền case để 4.1–4.3 phân tích, không kể lại."
+    },
+    {
+      "old": "Phần 6: 2 trang, tổng hợp kết quả; checklist bàn giao do nhóm đề xuất; kiểm feasibility và pilot có điều kiện. Không hứa phần trăm lợi ích TBS.",
+      "new": "Phần 6: 2 trang, checklist do nhóm đề xuất và kiểm khả thi. Kết nối selected jobbing characteristics → nhất quán bàn giao → quyết định QC; riêng S kiểm đầu vào/target, không chẩn đoán chuyền TBS."
+    },
+    {
+      "old": "Phần 7: 1 trang, trả lời hai RQ. Tài liệu tham khảo/phụ lục riêng. Nhận đủ 4/5 rồi chỉnh Introduction/Conclusion theo bài thực sự có.",
+      "new": "Phần 7: 1 trang, trả lời RQ1 ở mức thiết kế kiểm/bàn giao; RQ2: B1 c=2,9, L=3,45%, 693/700 good trong năm ca. Vật tư còn 2 tại 698 gross nhưng thiếu so 705 target. Giữ kết luận đúng giới hạn, không hứa cải thiện TBS."
+    },
+    {
+      "old": "Slide TBS 6–11, ghi chép chuyến 05/11/2026, bài giảng C1/C3/C4/C5 và bộ S. Khung mới 16–18 trang có mốc 17.",
+      "new": "Đồng bộ References: [2] C3; [3] C4; [4] C5; [5] TBS; [6–7] ghi chép; [8] S; [9] C1. C5 cho quan hệ lý thuyết; S sở hữu loss/floor/chất lượng/vật tư. Không coi manual trích trong slide là nguồn đã đọc độc lập."
+    },
+    {
+      "old": "Cấp mô tả case cho nhóm; nhận 4–5 để viết 6–7; duyệt nội dung chuyển cho Đàm.",
+      "new": "Nhận Huy 4.1/4.4, Đoàn 4.2, Nhật 4.3; Long 5.1–5.2, Xuân 5.3, Tuấn 5.4. Chuỗi số kiểm: 698 gross → 676 first-pass +22 lỗi →17 rework/5 scrap →693 good; chuyển bản duyệt cho Đàm."
+    },
+    {
+      "old": "Một bộ thống nhất thuật ngữ, số hình/bảng, nguồn và phiên bản; bản nội dung đã duyệt cho Đàm làm slides.",
+      "new": "Kiểm xuyên phần: c_req,g=T/(q+X), lower bound 3/4 cho ca đủ phút/ca 5; WIP không chứng minh không có transient; d khác L; G=G_max là giả định. 7 gross thiếu công suất và 5 kits thiếu so target không cộng thành 12."
+    },
+    {
+      "old": "Không biến khuyến nghị thành quy trình TBS đang thực hiện. Hạn chót/phân chia thuyết trình chưa chốt thì giữ mở.",
+      "new": "Checklist chưa là quy trình TBS đã xác minh. Bù riêng: 8 gross, 23,2 phút thuần, thêm 6 kits; tổng mở rộng 706/700/6 khác kỳ gốc 705 gross/5 scrap. Hạn nộp/thuyết trình chưa chốt thì giữ mở."
+    },
+    {
+      "old": "Bản sơ bộ trên sheet chỉ ghi ai làm gì; tài liệu này là hướng dẫn chi tiết. Khi đổi định nghĩa, dữ liệu hoặc phạm vi, ghi rõ để người tổng hợp xử lý cùng các phần liên quan.",
+      "new": "Theo report mẫu đã sửa ngày 17/11/2026; ưu tiên bản này khi hướng dẫn cũ diễn giải khác. Giữ bộ S và phạm vi đã chốt; mọi thay đổi phải thống nhất với Thành Khôi và các tác giả liên quan."
+    },
+    {
+      "old": "Manufacturing System 2026 | MSSV 2551258 | Cập nhật 17/11/2026",
+      "new": "Manufacturing System 2026 | MSSV 2551258 | Đồng bộ report đã sửa 17/11/2026"
+    }
+  ]
+}

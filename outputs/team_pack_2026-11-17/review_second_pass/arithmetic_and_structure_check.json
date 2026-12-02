@@ -1,0 +1,58 @@
+{
+  "B0": {
+    "cycle": "3.4",
+    "capacity": 123,
+    "balance_loss_percent": "17.65",
+    "idle_station_minutes": "1.8"
+  },
+  "B1": {
+    "cycle": "2.9",
+    "capacity": 144,
+    "balance_loss_percent": "3.45",
+    "idle_station_minutes": "0.3"
+  },
+  "model": {
+    "gross": 698,
+    "good": 693,
+    "FPY_percent": "96.85",
+    "final_yield_percent": "99.28",
+    "attainment_percent": "99.00",
+    "scrap_adjusted_station_bounds": [
+      3,
+      4
+    ],
+    "loss_threshold_percent": "2.64",
+    "kit_slack_at_698_gross": 2,
+    "gross_gap_to_target": 7,
+    "kit_gap_to_target": 5,
+    "recovery_gross": 8,
+    "recovery_net_minutes": "23.2",
+    "extra_kits": 6
+  },
+  "word": {
+    "total_pages": 19,
+    "main_pages": 17,
+    "references_page": 18,
+    "appendix_page": 19,
+    "outside_page_words": 0
+  },
+  "google": {
+    "total_pages": 19,
+    "main_pages": 17,
+    "references_page": 18,
+    "appendix_page": 19,
+    "outside_page_words": 0
+  },
+  "unchanged_word_pages_pixel_identical": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    15,
+    16,
+    19
+  ],
+  "native_content_matches_local": true
+}

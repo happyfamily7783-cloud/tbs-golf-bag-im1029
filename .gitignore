@@ -1,0 +1,22 @@
+# Dependencies and build output (rebuild with: cd web3d && npm install && npm run build)
+node_modules/
+web3d/dist/
+# Deploy staging copy + Vercel link (redeploy steps are in progress.md)
+web3d/.deploy/
+.vercel/
+# Visual-companion scratch (mockup server state, session token)
+web3d/.superpowers/brainstorm/
+# Local scratch and an old Obsidian backup
+tmp/
+# Machine-local settings
+.claude/settings.local.json
+**/.claude/settings.local.json
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+# Unrelated chat transcript with expired signed download URLs (AWS key IDs) — kept local only
+_codex_import/4_chats/2026-11-04__Refine online civility research topic__cfb52d30.md
+__pycache__/
+*.pyc

@@ -1,0 +1,252 @@
+{
+  "arithmetic": {
+    "B0": {
+      "loads": [
+        "2.0",
+        "3.4",
+        "3.0"
+      ],
+      "cycle": "3.4",
+      "gross": 123,
+      "loss_percent": "17.65"
+    },
+    "B1": {
+      "loads": [
+        "2.9",
+        "2.9",
+        "2.6"
+      ],
+      "cycle": "2.9",
+      "gross": 144,
+      "loss_percent": "3.45"
+    },
+    "five_shifts": {
+      "minutes": [
+        "420",
+        "411.60",
+        "403.20",
+        "420",
+        "378.00"
+      ],
+      "gross": [
+        144,
+        141,
+        139,
+        144,
+        130
+      ],
+      "good": [
+        143,
+        140,
+        138,
+        143,
+        129
+      ],
+      "first_pass_percent": "96.85",
+      "final_yield_percent": "99.28"
+    }
+  },
+  "tables": [
+    {
+      "rows": 6,
+      "columns": 3,
+      "headers": [
+        "Checkpoint",
+        "Object and function",
+        "Evidence needed to assess outcomes"
+      ]
+    },
+    {
+      "rows": 5,
+      "columns": 3,
+      "headers": [
+        "Lecture principle",
+        "Case source",
+        "Defensible conclusion"
+      ]
+    },
+    {
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+        "Task",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "rows": 9,
+      "columns": 2,
+      "headers": [
+        "Quantity",
+        "Formula and interpretation"
+      ]
+    },
+    {
+      "rows": 3,
+      "columns": 5,
+      "headers": [
+        "Option",
+        "Station loads 1 / 2 / 3",
+        "Cycle min/unit",
+        "Gross/shift",
+        "L"
+      ]
+    },
+    {
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+        "Shift",
+        "d",
+        "T min",
+        "Gross G",
+        "Good Q",
+        "Q − 140"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "characters": 3298,
+      "section_check": "1 Introduction"
+    },
+    {
+      "page": 2,
+      "characters": 2516,
+      "section_check": "3 The TBS system"
+    },
+    {
+      "page": 3,
+      "characters": 3350,
+      "section_check": "3.3 Material"
+    },
+    {
+      "page": 4,
+      "characters": 3261,
+      "section_check": "4 Comparing"
+    },
+    {
+      "page": 5,
+      "characters": 3277,
+      "section_check": "4.2 Turning"
+    },
+    {
+      "page": 6,
+      "characters": 2978,
+      "section_check": "4.3 Quality"
+    },
+    {
+      "page": 7,
+      "characters": 2734,
+      "section_check": "4.4 Limits"
+    },
+    {
+      "page": 8,
+      "characters": 2636,
+      "section_check": "5 Quantitative"
+    },
+    {
+      "page": 9,
+      "characters": 1958,
+      "section_check": "5.2 Two allocations"
+    },
+    {
+      "page": 10,
+      "characters": 2486,
+      "section_check": "5.3 Five shifts"
+    },
+    {
+      "page": 11,
+      "characters": 3198,
+      "section_check": "6 Discussion"
+    },
+    {
+      "page": 12,
+      "characters": 2727,
+      "section_check": "7 Conclusion"
+    }
+  ],
+  "geometry": [
+    {
+      "page": 1,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 2,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 3,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 4,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 5,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 6,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 7,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 8,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 9,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 10,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 11,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 12,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    }
+  ],
+  "rendering": "Native Microsoft Word PDF export then bundled PDFium; packaged renderer unavailable because LibreOffice is absent."
+}

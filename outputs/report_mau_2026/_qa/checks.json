@@ -1,0 +1,252 @@
+{
+  "arithmetic": {
+    "B0": {
+      "loads": [
+        "2.0",
+        "3.4",
+        "3.0"
+      ],
+      "cycle": "3.4",
+      "gross": 123,
+      "loss_percent": "17.65"
+    },
+    "B1": {
+      "loads": [
+        "2.9",
+        "2.9",
+        "2.6"
+      ],
+      "cycle": "2.9",
+      "gross": 144,
+      "loss_percent": "3.45"
+    },
+    "five_shifts": {
+      "minutes": [
+        "420",
+        "411.60",
+        "403.20",
+        "420",
+        "378.00"
+      ],
+      "gross": [
+        144,
+        141,
+        139,
+        144,
+        130
+      ],
+      "good": [
+        143,
+        140,
+        138,
+        143,
+        129
+      ],
+      "first_pass_percent": "96.85",
+      "final_yield_percent": "99.28"
+    }
+  },
+  "tables": [
+    {
+      "rows": 6,
+      "columns": 3,
+      "headers": [
+        "Điểm kiểm",
+        "Đối tượng và chức năng",
+        "Chứng cứ còn thiếu để đánh giá kết quả"
+      ]
+    },
+    {
+      "rows": 5,
+      "columns": 3,
+      "headers": [
+        "Nguyên tắc bài giảng",
+        "Nguồn case",
+        "Nhận định có thể bảo vệ"
+      ]
+    },
+    {
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+        "Việc",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "rows": 9,
+      "columns": 2,
+      "headers": [
+        "Đại lượng",
+        "Công thức và ý nghĩa"
+      ]
+    },
+    {
+      "rows": 3,
+      "columns": 5,
+      "headers": [
+        "Phương án",
+        "Tải trạm 1 / 2 / 3",
+        "Chu kỳ phút/cụm",
+        "Gross/ca",
+        "L"
+      ]
+    },
+    {
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+        "Ca",
+        "d",
+        "T phút",
+        "Gross G",
+        "Good Q",
+        "Q − 140"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "characters": 2867,
+      "section_check": "1 Mở đầu"
+    },
+    {
+      "page": 2,
+      "characters": 2230,
+      "section_check": "3 Hệ thống"
+    },
+    {
+      "page": 3,
+      "characters": 3041,
+      "section_check": "3.3 Chuẩn bị"
+    },
+    {
+      "page": 4,
+      "characters": 2871,
+      "section_check": "4 Đối chiếu"
+    },
+    {
+      "page": 5,
+      "characters": 2889,
+      "section_check": "4.2 Chuyển"
+    },
+    {
+      "page": 6,
+      "characters": 2770,
+      "section_check": "4.3 Chất lượng"
+    },
+    {
+      "page": 7,
+      "characters": 2610,
+      "section_check": "4.4 Phạm vi"
+    },
+    {
+      "page": 8,
+      "characters": 2365,
+      "section_check": "5 Phân tích"
+    },
+    {
+      "page": 9,
+      "characters": 1941,
+      "section_check": "5.2 Hai cách"
+    },
+    {
+      "page": 10,
+      "characters": 2204,
+      "section_check": "5.3 Năm ca"
+    },
+    {
+      "page": 11,
+      "characters": 2864,
+      "section_check": "6 Thảo luận"
+    },
+    {
+      "page": 12,
+      "characters": 2657,
+      "section_check": "7 Kết luận"
+    }
+  ],
+  "geometry": [
+    {
+      "page": 1,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 2,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 3,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 4,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 5,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 6,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 7,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 8,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 9,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 10,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 11,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    },
+    {
+      "page": 12,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "outside_page_chars": 0
+    }
+  ],
+  "rendering": "Native Microsoft Word PDF export then bundled PDFium; packaged renderer unavailable because LibreOffice is absent."
+}

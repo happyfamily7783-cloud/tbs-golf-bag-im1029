@@ -1,0 +1,6 @@
+shift,loss_fraction,effective_minutes,gross_capacity,gross_output_assumed,first_pass_defects,rework_success,scrap,good_output,good_target,variance
+1,0,420,144,144,5,4,1,143,140,3
+2,0.02,411.6,141,141,4,3,1,140,140,0
+3,0.04,403.2,139,139,4,3,1,138,140,-2
+4,0,420,144,144,5,4,1,143,140,3
+5,0.10,378,130,130,4,3,1,129,140,-11

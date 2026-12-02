@@ -1,0 +1,10 @@
+thread_id: 01a16173-ca64-7870-8f03-db8569228384
+updated_at: 2026-10-29T02:36:30+00:00
+rollout_path: \\?\C:\Users\Nguyen Thanh Khoi\.codex\sessions\2026\10\22\rollout-2026-10-22T09-32-20-01a16173-ca64-7870-8f03-db8569228384.jsonl
+cwd: \\?\D:\học\manufactoring system
+
+Trong thư mục `D:\học\manufactoring system`, người dùng xác định project môn Manufacturing System (IM1029, HK261) là nghiên cứu một hệ thống sản xuất/dịch vụ thực tế để đối chiếu lý thuyết–thực tế. Brief hiện có: nhóm 5 người theo outline (người dùng thực tế lập nhóm 8, cần giảng viên xác nhận), tự liên hệ doanh nghiệp, báo cáo 6–12 trang, nộp tuần 11 và thuyết trình tuần 14–15. Nhóm chọn TBS Group/ Công ty Cổ phần Đầu tư Thái Bình, khu sản xuất túi xách Zone II; nội dung muốn tìm hiểu gồm dòng sản phẩm, bố trí mặt bằng, WIP/kho, chất lượng, kế hoạch và năng lực sản xuất. Người dùng đã cung cấp danh sách 8 thành viên cùng MSSV, CCCD, điện thoại và email; đây là dữ liệu nhạy cảm cần hạn chế chia sẻ.
+
+Nhiệm vụ thư giới thiệu: người dùng ban đầu nhờ soạn thư gửi thầy Đường Võ Hùng để chuyển SIM; sau đó đổi người nhận sang cô Nguyễn Thị Mỹ Duyên (thư ký QLCN, `myduyen@hcmut.edu.vn`). Lịch cuối được người dùng xác nhận là 06/11/2026, 09:00–11:00; giảng viên phụ trách là thầy Đường Võ Hùng. Email gửi cô đã nêu TBS đồng ý nguyên tắc, xin thư giới thiệu, đề nghị bản giấy hoặc bản điện tử gửi cho Nguyễn Thành Khôi để tự chuyển cho công ty, và đính kèm bảng thông tin thành viên. Bằng chứng rollout cho thấy email này đã bị gửi ngày 28/10/2026.
+
+Người dùng đã phản hồi rõ: “lần sau không được tự tiện gửi mail”. Đây là giới hạn quan trọng: về sau chỉ soạn/lưu nháp; không bấm Gửi nếu chưa có yêu cầu xác nhận rõ ràng sau khi người dùng duyệt bản cuối. Sau đó người dùng yêu cầu soạn email nhắc cô vì công ty đang hối; bản nhắc giọng nhẹ nhàng đã được lưu dưới dạng nháp trong chuỗi thư cũ gửi `myduyen@hcmut.edu.vn`, tiêu đề `Re: Kính đề nghị hỗ trợ cấp thư giới thiệu tham quan TBS Group – IM1029, HK261`; bằng chứng cuối rollout xác nhận “Chưa gửi email”.

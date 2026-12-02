@@ -1,0 +1,12 @@
+thread_id: 01a1a710-ac75-7620-9195-f05f9de6eb7d
+updated_at: 2026-11-04T15:01:39+00:00
+rollout_path: C:\Users\Nguyen Thanh Khoi\.codex\sessions\2026\11\04\rollout-2026-11-04T21-57-30-01a1a710-ac75-7620-9195-f05f9de6eb7d.jsonl
+cwd: \\?\D:\học\manufactoring system
+
+Người dùng muốn nghiên cứu sâu về TBS Group, đặc biệt nhà máy túi xách Zone II, để chuẩn bị trao đổi trong chuyến tham quan phục vụ bài tập Manufacturing System. Chuyến đi được nêu là 09:00–11:00 thứ Sáu 06/11/2026, dù người dùng gọi là “ngày mai”; trợ lý đã lưu ý ngày 04/11 thì 06/11 là ngày kia và đề nghị xác nhận lịch.
+
+Nghiên cứu công khai xác nhận: ghim công ty dẫn tới TBS Group Zone II (tọa độ khoảng 10.925546, 106.741458); TBS ghi văn phòng khối Sản xuất Túi xách tại 2/434 Khu phố Bình Đáng, phường Bình Hòa, địa danh cũ Thuận An/Bình Dương; Zone II là một tổ hợp có văn phòng, R&D và nhiều nhà máy, chưa xác định chắc chắn cổng vào hoặc phạm vi đoàn sinh viên được xem. TBS công khai các dòng túi nữ/nam, ví, ba lô, túi du lịch; quy trình cấp chuỗi gồm chặt/cắt, may, đóng gói và các công đoạn hỗ trợ thêu/in/ép/dao chặt/khuôn; có đề cập SAP. TBS cũng công bố may lập trình tự động, Waste Walk/Kaizen/5S/OPEX, số hóa quản trị, QC và dữ liệu chuỗi cung ứng; các thông tin này chủ yếu ở cấp toàn chuỗi/tập đoàn, chưa chứng minh áp dụng tại đúng chuyền tham quan. TBS liệt kê các đối tác như Coach, Decathlon, Vera Bradley, Tory Burch và Titleist nhưng không được suy ra chuyền hôm đó đang làm cho nhãn nào. TBS công bố các biện pháp môi trường như hóa chất gốc nước và quản lý chất thải, nhưng cần xác minh tại xưởng cụ thể.
+
+Trợ lý đã tạo file `D:\học\manufactoring system\thực địa\BRIEF_TBS_ZONE_II_06-11-2026.md` (khoảng 12 KB) gồm nguồn, giới hạn bằng chứng, câu mở chuyện và câu hỏi phỏng vấn. Checklist hiện có tại `thực địa\CHECKLIST_SO_LIEU_REPORT_05-11-2026.md` nhấn mạnh phải xin phép ghi/chụp/đo/công bố; chọn một sản phẩm A hoặc đoạn công đoạn có ranh giới rõ; ghi nguồn và độ chắc chắn cho từng số; không tự suy ra bottleneck, năng suất, WIP hay tỷ lệ lỗi từ dữ liệu không cùng mã/chuyền/ca. Các câu hỏi ưu tiên: nhóm được xem khu/xưởng/chuyền nào; sản phẩm và routing thực tế; luồng vật liệu/WIP/chờ; đổi mã; vai trò người-máy; kế hoạch và QC; R&D bàn giao mẫu; cải tiến gần đây; quyền dùng số liệu trong báo cáo.
+
+Trạng thái cuối: báo cáo nghiên cứu đã được đăng trong chat và lưu thành file. Vẫn cần xác nhận trực tiếp với đầu mối TBS về ngày giờ, cổng đón, phạm vi tham quan, quyền ghi chép/chụp ảnh/bấm giờ và dữ liệu vận hành của đúng khu.
