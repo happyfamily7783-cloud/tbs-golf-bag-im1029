@@ -394,7 +394,7 @@ const S10 = {
         { at: 0, label: 'Lesson 2', text: 'Theory explains most of the system — the deviations are where the learning is.' },
         { at: 0, label: 'Lesson 3', text: 'Read each checkpoint through the decision it serves.' },
         { at: 1, label: 'Closing', text: 'Specify what is transferred, how it is accepted and which constraints must hold before judging a plan feasible.' },
-        { at: 2, label: 'Limits', text: 'One site visit · the classification is the group\'s reading · G-01 numbers are not TBS numbers.' },
+        { at: 2, label: 'Limits', text: 'One site visit · the classification is the group\'s reading.' },
       ],
     },
   },
