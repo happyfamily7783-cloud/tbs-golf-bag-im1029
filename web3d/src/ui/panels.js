@@ -1,6 +1,7 @@
 // Floating panels for text-heavy scenes. Items with `at` reveal progressively by step.
 import { el, tag } from './dom.js';
 import { threshold, SHIFT_MIN } from '../model/g01.js';
+import { fitScale } from './fit.js';
 
 function itemNode(it, cls = 'item') {
   const n = el('div', cls);
@@ -98,7 +99,7 @@ RENDER.conclusion = RENDER.list;
 
 const DOCK_LEFT = ['formulas', 'shifts'];
 
-export function createPanels(root) {
+export function createPanels(root, { titleEl } = {}) {
   let node = null;
   let key = null;
 
@@ -111,14 +112,17 @@ export function createPanels(root) {
       if (panelId) {
         const panel = scene.panels[panelId];
         node = el('section', `panel k-${panel.kind}`);
-        RENDER[panel.kind](panel, node);
+        const inner = el('div', 'pin'); // scaled as one block by fit()
+        RENDER[panel.kind](panel, inner);
         if (panel.source && panel.kind !== 'quality') {
           const src = el('div', 'src');
           src.append(tag(panel.source));
-          node.append(src);
+          inner.append(src);
         }
+        node.append(inner);
         if (DOCK_LEFT.includes(panel.kind)) node.classList.add('dock-left');
         root.append(node);
+        fit();
         requestAnimationFrame(() => node && node.classList.add('on'));
       }
     }
@@ -132,5 +136,27 @@ export function createPanels(root) {
     }
   }
 
-  return { show, element: () => node };
+  // Shrink the whole panel (all steps revealed or not: hidden items still take their space) so it
+  // never spills past its box onto the footer. Below the floor it scrolls instead.
+  function fit() {
+    if (!node) return;
+    const inner = node.firstElementChild;
+    inner.style.zoom = '';
+    node.style.maxHeight = '';
+    if (node.classList.contains('dock-left') && titleEl) {
+      // docked bottom-left under the title: its top must stay below the title block
+      const titleBottom = titleEl.offsetTop + titleEl.offsetHeight + 20;
+      const bottom = parseFloat(getComputedStyle(node).bottom);
+      const room = window.innerHeight - bottom - titleBottom;
+      if (room < parseFloat(getComputedStyle(node).maxHeight)) node.style.maxHeight = `${Math.max(120, room)}px`;
+    }
+    const cs = getComputedStyle(node);
+    const maxH = parseFloat(cs.maxHeight); // 'none' on phones → NaN → use the live height
+    const box = (Number.isFinite(maxH) ? maxH : node.clientHeight) - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const k = fitScale(inner.scrollHeight, box);
+    if (k < 1) inner.style.zoom = String(k);
+    node.classList.toggle('scrolls', inner.getBoundingClientRect().height > box + 1);
+  }
+
+  return { show, fit, element: () => node };
 }

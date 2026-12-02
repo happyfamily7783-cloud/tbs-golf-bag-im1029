@@ -1,7 +1,9 @@
-// Colour themes. Night Shift is the original look; Day Shift and Paper are bright options for
-// washed-out classroom projectors. A theme is chosen once at load (?theme=day or the saved choice);
-// switching reloads the page at the same step, so every material is built in the right colours.
-const STORE_KEY = 'tbs-theme';
+// Colour themes. Day Shift is the default: classroom projectors wash out dark scenes. Paper is the
+// highest-contrast fallback; Night Shift is the original dark look. A theme is chosen once at load
+// (?theme=night or the saved choice); switching reloads the page at the same step, so every
+// material is built in the right colours.
+export const STORE_KEY = 'tbs-theme-v2'; // v2: choices saved while Night was the default no longer apply
+export const DEFAULT_THEME = 'day';
 
 const night = {
   label: 'Night Shift',
@@ -26,12 +28,13 @@ const night = {
   },
 };
 
-// Warm daylight factory: light concrete, mid-grey machines, darker amber so it still reads on white.
+// Warm daylight factory: mid-light concrete (not white: projectors glare), mid-grey machines,
+// darker amber so it still reads on a light floor.
 const day = {
   label: 'Day Shift',
   dark: false,
   color: {
-    bg: 0xd9d3c7, floor: 0xbdb6a8, body: 0x6d6a63, bodyDark: 0x55524c, top: 0x8f8a80, steel: 0x80838a,
+    bg: 0xd6d0c4, floor: 0xb3ab9c, body: 0x6d6a63, bodyDark: 0x55524c, top: 0x8f8a80, steel: 0x80838a,
     paper: 0xf2ede2, roll: 0x8a7a5f, carton: 0xb08a55, accent: 0xe08a00, accentDim: 0xb86e00,
     alert: 0xc23b1f, sodium: 0xfff1d6, wood: 0x9c7f5a, rubber: 0x2b2a28, glass: 0xbfd0d4,
     screen: 0x46525a, led: 0xffffff, glow: 0xd9b77a, fabA: 0x6f6150, fabB: 0x4f5a55, fabC: 0x8a4f35,
@@ -40,7 +43,7 @@ const day = {
     dust: 0xffffff, stripeBg: '#e2d9c4', stripe: '#d08a10',
   },
   light: {
-    exposure: 1.0, hemiSky: 0xfff6e6, hemiGround: 0x8a8070, hemi: 2.3, sunColor: 0xfff1dc, sun: 1.6,
+    exposure: 0.9, hemiSky: 0xfff6e6, hemiGround: 0x8a8070, hemi: 2.1, sunColor: 0xfff1dc, sun: 1.45,
     spot: 320, spotDim: 220, shaft: 0, fogMin: 0.002, fogMax: 0.006, fogK: 0.3, dust: 0, pools: 0.12,
   },
   sky: [[0, '#9fbbd0'], [0.4, '#cbd8df'], [0.49, '#efe6d3'], [0.52, '#d9d3c7'], [1, '#d9d3c7']],
@@ -75,13 +78,13 @@ const paper = {
 };
 
 export const THEMES = { night, day, paper };
-export const THEME_ORDER = ['night', 'day', 'paper'];
+export const THEME_ORDER = ['day', 'paper', 'night'];
 
 export function resolveTheme(search, stored) {
   const fromUrl = new URLSearchParams(search || '').get('theme');
   if (fromUrl && THEMES[fromUrl]) return fromUrl;
   if (stored && THEMES[stored]) return stored;
-  return 'night';
+  return DEFAULT_THEME;
 }
 
 export const nextTheme = (name) => THEME_ORDER[(THEME_ORDER.indexOf(name) + 1) % THEME_ORDER.length];
@@ -90,7 +93,7 @@ function readStored() {
   try { return globalThis.localStorage?.getItem(STORE_KEY) ?? null; } catch { return null; }
 }
 
-export const THEME_NAME = typeof window === 'undefined' ? 'night' : resolveTheme(window.location.search, readStored());
+export const THEME_NAME = typeof window === 'undefined' ? DEFAULT_THEME : resolveTheme(window.location.search, readStored());
 export const THEME = THEMES[THEME_NAME];
 
 // Remember the choice, drop ?theme= from the URL, and reload at the same step.

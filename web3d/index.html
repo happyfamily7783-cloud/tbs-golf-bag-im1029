@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <script>try { var t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('tbs-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <script>document.documentElement.dataset.theme = 'day'; try { var t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('tbs-theme-v2'); if (t === 'night' || t === 'paper') document.documentElement.dataset.theme = t; } catch (e) {}</script>
   <title>From Sample to Shipment — TBS Golf-Bag System · CC02 Group 10</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

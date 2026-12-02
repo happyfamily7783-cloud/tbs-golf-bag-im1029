@@ -52,9 +52,11 @@ async function boot() {
   rig.attachDrag(canvas);
 
   const overlay = createOverlay(ui);
-  const panels = createPanels(ui);
-  const popups = createPopups(ui, stage.camera, { avoidEl: overlay.titleEl, panelEl: panels.element });
+  const panels = createPanels(ui, { titleEl: overlay.titleEl });
+  const popups = createPopups(ui, stage.camera, { avoidEl: overlay.titleEl, panelEl: panels.element, footEl: overlay.footEl });
   stage.onFrame((dt) => { factory.update(dt); popups.update(); });
+  window.addEventListener('resize', () => panels.fit());
+  document.fonts?.ready.then(() => panels.fit()); // webfonts change line wraps
 
   const app = createApp({ stage, rig, factory, bay, overlay, panels, popups });
   // Dev-only hook for framing shots in the browser; stripped from production builds.

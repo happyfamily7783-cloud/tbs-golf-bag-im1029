@@ -19,7 +19,7 @@ Chỉ mở report PDF khi cần kiểm một con số cụ thể — nội dung 
 
 ## Link đang chạy
 
-- Web: https://tbs-golf-bag-system.vercel.app (theme sáng: `?theme=day`, `?theme=paper`; nhảy bước: `#S6.3`)
+- Web: https://tbs-golf-bag-system.vercel.app (mặc định Day Shift; `?theme=paper` tương phản cao, `?theme=night` bản tối gốc; nhảy bước: `#S6.3`)
 - Script thuyết trình (Claude doc): https://claude.ai/artifact/4pP7FGPqKRy3QejaVCWtMV
 
 ## Chạy web3d
@@ -28,7 +28,7 @@ Chỉ mở report PDF khi cần kiểm một con số cụ thể — nội dung 
 cd web3d
 npm install
 npm run dev        # http://localhost:5183
-npx vitest run     # 68 test: số G-01, dữ liệu scene, điều hướng, popup, theme, cảm ứng
+npx vitest run     # 73 test: số G-01, dữ liệu scene, điều hướng, popup, theme, co chữ, cảm ứng
 npm run build      # ra web3d/dist
 ```
 
@@ -41,7 +41,7 @@ Phím khi chiếu: → / Space = tiếp · ← = lùi · `.`/`b` màn đen · `f
 - `data/scenes.js` — toàn bộ chữ + số trên màn hình, từng bước của 11 scene, nhãn nguồn.
 - `model/g01.js` — mô hình G-01 (cân bằng chuyền, 5 ca, chất lượng); số được **tính**, không gõ tay.
 - `world/` — nhà máy 3D (`zones.js`, `props.js`, `campus.js`, `bay.js`, `layout.js` = vị trí camera/anchor).
-- `stage/` — renderer, ánh sáng, camera bay; `theme.js` — 3 theme màu (night/day/paper).
+- `stage/` — renderer, ánh sáng, camera bay; `theme.js` — 3 theme màu (day mặc định / paper / night); `ui/style.css` — biến màu theo `html[data-theme]`, footer, panel tự co chữ (`ui/fit.js`).
 - `ui/` — tiêu đề, panel, popup, điều khiển cảm ứng; `nav/` — phím, hash URL.
 
 ## Quy tắc nội dung (bắt buộc)
@@ -53,7 +53,7 @@ Phím khi chiếu: → / Space = tiếp · ← = lùi · `.`/`b` màn đen · `f
 
 ## Việc còn lại (xem checklist trong `progress.md`)
 
-- Chọn theme mặc định sau khi thử trên máy chiếu thật.
+- Thử Day Shift trên máy chiếu thật của lớp; nếu vẫn mờ thì bấm `t` sang Paper.
 - Nhóm điền cột "Người nói" trong script, diễn tập bấm giờ trên máy lớp.
 - Thử trên điện thoại thật (mới kiểm bằng giả lập).
 

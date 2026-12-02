@@ -10,6 +10,7 @@ const GRAIN_SVG = `<svg viewBox="0 0 300 300" preserveAspectRatio="none" xmlns="
 
 export function createOverlay(root) {
   const vignette = el('div', 'vignette');
+  const scrim = el('div', 'scrim'); // soft wash behind the title so it reads over any scene
   const dimmer = el('div', 'dimmer');
   const grain = el('div', 'grain');
   grain.innerHTML = GRAIN_SVG;
@@ -32,9 +33,12 @@ export function createOverlay(root) {
     return s;
   });
   const disclaimer = el('div', 'disclaimer', "Illustrative 3D layout — not TBS's actual floor plan");
+  // Solid footer: progress rail + disclaimer on one opaque strip, so they never sit on the 3D scene.
+  const foot = el('footer', 'foot');
+  foot.append(rail, disclaimer);
   const blackout = el('div', 'blackout');
 
-  root.append(vignette, dimmer, grain, title, rail, disclaimer);
+  root.append(vignette, scrim, dimmer, grain, title, foot);
   document.body.append(blackout);
 
   let currentScene = null;
@@ -61,6 +65,7 @@ export function createOverlay(root) {
 
   return {
     titleEl: title,
+    footEl: foot,
     setScene,
     setDim: (on) => dimmer.classList.toggle('on', on),
     toggleBlack: () => blackout.classList.toggle('on'),

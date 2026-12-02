@@ -33,7 +33,7 @@ function popupNode(p) {
   return node;
 }
 
-export function createPopups(root, camera, { avoidEl, panelEl } = {}) {
+export function createPopups(root, camera, { avoidEl, panelEl, footEl } = {}) {
   const layer = el('div', 'pops');
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
   svg.classList.add('leaders');
@@ -72,7 +72,9 @@ export function createPopups(root, camera, { avoidEl, panelEl } = {}) {
 
   function update() {
     if (!items.length) return;
-    const view = { w: window.innerWidth, h: window.innerHeight };
+    // The usable height stops above the solid footer.
+    const footTop = footEl && !window.matchMedia(COMPACT).matches ? footEl.getBoundingClientRect().top - 8 : window.innerHeight;
+    const view = { w: window.innerWidth, h: footTop };
     const margin = Math.round(view.w * 0.042);
     let avoid = null;
     if (avoidEl) {
@@ -87,9 +89,11 @@ export function createPopups(root, camera, { avoidEl, panelEl } = {}) {
       const r = pEl.getBoundingClientRect();
       placed.push({ x: r.left - 12, y: r.top - 12, w: r.width + 24, h: r.height + 24 });
     }
-    // floating popups stack in the right column, top-down
-    let floatTop = view.h * 0.1;
-    items.filter((it) => !it.p.anchor).forEach((it) => {
+    // floating popups stack in the right column; start higher when the stack would reach the footer
+    const floats = items.filter((it) => !it.p.anchor);
+    const stackH = floats.reduce((n, it) => n + it.node.offsetHeight + 16, -16);
+    let floatTop = Math.max(24, Math.min(window.innerHeight * 0.1, view.h - 16 - stackH));
+    floats.forEach((it) => {
       const w = it.node.offsetWidth; const h = it.node.offsetHeight;
       const left = view.w - margin - w;
       it.node.style.left = `${left}px`; it.node.style.top = `${floatTop}px`;
@@ -108,10 +112,10 @@ export function createPopups(root, camera, { avoidEl, panelEl } = {}) {
       placed.forEach((r) => {
         if (left < r.x + r.w && left + size.w > r.x && top < r.y + r.h && top + size.h > r.y) top = r.y + r.h + 14;
       });
-      top = Math.min(top, view.h - 24 - size.h - view.h * 0.06);
+      top = Math.max(24, Math.min(top, view.h - 16 - size.h));
       placed.push({ x: left, y: top, w: size.w, h: size.h });
       it.node.style.left = `${left}px`; it.node.style.top = `${top}px`;
-      const visible = !behind && sx >= 0 && sx <= view.w && sy >= 0 && sy <= view.h;
+      const visible = !behind && sx >= 0 && sx <= view.w && sy >= 0 && sy <= window.innerHeight;
       it.dot.style.display = visible ? 'block' : 'none';
       it.dot.style.left = `${sx}px`; it.dot.style.top = `${sy}px`;
       const show = leader && visible && !it.hidden;
