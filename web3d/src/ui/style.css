@@ -182,7 +182,7 @@ html, body { width: 100%; height: 100%; background: var(--bg); overflow: hidden;
 .k-quality .lines .txt { font-size: var(--fs-small); }
 .k-quality .lesson .txt { font: 800 clamp(22px, 1.8vw, 38px)/1 var(--display); color: var(--accent-strong); text-transform: uppercase; }
 
-/* footer: one opaque strip for the scene rail + disclaimer */
+/* footer: one opaque strip for the scene rail */
 .foot { position: absolute; left: 0; right: 0; bottom: 0; height: var(--foot-h); display: flex; align-items: center; gap: 2vw; padding: 0 4.2vw; background: var(--foot-bg); border-top: 1px solid var(--foot-line); }
 .rail { flex: 1; min-width: 0; display: flex; gap: 0.3vw; }
 .rail .seg { flex: 1 1 0; min-width: 0; border-top: 3px solid var(--foot-track); padding-top: 0.5em; font: 600 clamp(10px, 0.7vw, 15px)/1.2 var(--mono); color: var(--foot-dim); letter-spacing: 0.03em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color 0.3s, border-color 0.3s; }
@@ -192,7 +192,6 @@ html, body { width: 100%; height: 100%; background: var(--bg); overflow: hidden;
 .rail .dots { display: inline-flex; gap: 2px; margin-left: 0.5em; vertical-align: middle; }
 .rail .dots i { width: 4px; height: 4px; background: var(--foot-track); display: inline-block; }
 .rail .dots i.on { background: var(--foot-acc); }
-.disclaimer { flex: 0 0 auto; max-width: 14vw; text-align: right; font: 400 clamp(10px, 0.62vw, 13px)/1.35 var(--mono); color: var(--foot-dim); letter-spacing: 0.04em; }
 .blackout { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; transition: opacity 0.35s; }
 .blackout.on { opacity: 1; }
 .loading { position: fixed; inset: 0; display: grid; place-items: center; font: 600 var(--fs-small) var(--mono); letter-spacing: 0.2em; color: var(--accent-text); background: var(--bg); transition: opacity 0.6s; }
@@ -202,7 +201,6 @@ html, body { width: 100%; height: 100%; background: var(--bg); overflow: hidden;
 /* narrow projectors (1024–1199 px): other scenes show just their number; the current one keeps its name */
 @media (max-width: 1199px) and (min-width: 761px) {
   .rail .seg:not(.on) .nm { display: none; }
-  .disclaimer { max-width: 22vw; }
 }
 
 /* bright themes: cards lift off the scene with a soft shadow (no text halos: they smear on projectors) */
@@ -282,7 +280,6 @@ html[data-theme='day'] .panel, html[data-theme='paper'] .panel { box-shadow: 0 1
   .rail .seg.on { color: var(--accent-text); border-top-color: var(--accent); flex: 1 1 0; padding-right: 0; }
   .rail .seg { font-size: 9px; padding-top: 5px; text-overflow: clip; }
   .rail .seg .nm, .rail .dots { display: none; }
-  .disclaimer { position: absolute; text-align: left; color: var(--ink-faint); left: 14px; right: auto; max-width: calc(100% - 250px); bottom: calc(34px + env(safe-area-inset-bottom)); font-size: 9px; line-height: 1.35; }
   .touchnav { right: 10px; bottom: calc(30px + env(safe-area-inset-bottom)); }
 }
 

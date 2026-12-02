@@ -1,4 +1,4 @@
-// Fixed chrome: title block, scene rail, disclaimer, grain, dimmer, blackout.
+// Fixed chrome: title block, scene rail, grain, dimmer, blackout.
 import { el, tag } from './dom.js';
 
 // No numbers here: the rail is on screen in every scene, without a source label.
@@ -32,10 +32,9 @@ export function createOverlay(root) {
     rail.append(s);
     return s;
   });
-  const disclaimer = el('div', 'disclaimer', "Illustrative 3D layout — not TBS's actual floor plan");
-  // Solid footer: progress rail + disclaimer on one opaque strip, so they never sit on the 3D scene.
+  // Solid footer: the progress rail on one opaque strip, so it never sits on the 3D scene.
   const foot = el('footer', 'foot');
-  foot.append(rail, disclaimer);
+  foot.append(rail);
   const blackout = el('div', 'blackout');
 
   root.append(vignette, scrim, dimmer, grain, title, foot);
